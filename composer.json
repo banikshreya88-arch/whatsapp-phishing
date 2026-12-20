@@ -1,0 +1,14 @@
+{
+    "name": "your-project-name",
+    "description": "A short description of your project",
+    "type": "project",
+    "require": {
+        "php": "^7.4",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Your\\Namespace\\": "src/"
+        }
+    }
+}
