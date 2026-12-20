@@ -21,6 +21,25 @@ jobs:
       with:
         php-version: '7.4'
 
+    - name: Create composer.json
+      run: |
+        cat <<EOF > composer.json
+        {
+            "name": "your-project-name",
+            "description": "A short description of your project",
+            "type": "project",
+            "require": {
+                "php": "^7.4",
+                "ext-json": "*"
+            },
+            "autoload": {
+                "psr-4": {
+                    "Your\\Namespace\\": "src/"
+                }
+            }
+        }
+        EOF
+
     - name: Install dependencies
       run: composer install
 
